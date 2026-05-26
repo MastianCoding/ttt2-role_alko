@@ -1,0 +1,10 @@
+{
+	"title"		:	"[TTT2] Alkoholiker [ROLE]",
+	"type"		:	"ServerContent",
+    "tags"		:	[ "roleplay", "fun" ],
+    "ignore"    : [
+        ".git/*",
+        ".gitignore",
+        "README.md"
+    ]
+}
